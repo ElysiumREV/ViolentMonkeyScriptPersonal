@@ -1,0 +1,4 @@
+#!/bin/sh
+
+# Executa ggshield apenas no push (sem pre-commit para economizar cota)
+exec ggshield secret scan pre-push "$@"
